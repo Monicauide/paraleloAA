@@ -1,0 +1,31 @@
+"""nombre = input ("ingrese el nombre")
+apellido  = input ("ingrese el apellido")
+resultado = f"{nombre} {apellido}"
+print (resultado)"""
+
+
+"""nombre = input ("ingrese el nombre")
+apellido = input ("ingrese el apellido")
+nombre_completo = nombre + " " + apellido
+print(nombre_completo)"""
+
+"""x = True
+y = False
+print (x,y)"""
+
+
+"""nota1 = float(input("Ingresa la primera calificación: "))
+nota2 = int(input("Ingresa la segunda calificación: "))
+nota3 = int(input("Ingresa la tercera calificación: "))
+promedio = (nota1 + nota2 + nota3) / 3
+print(promedio)"""
+
+valor1 = int(input("Ingresa un numero: "))
+valor2 = int(input("Ingresa un numero: "))
+suma = valor1 + valor2
+print (suma)
+
+"""valor1 = int(input("ingreso de un numero:"))
+valor2 = int(input("ingreso de segundo numero"))
+suma = valor1 + valor2
+print (suma)"""
